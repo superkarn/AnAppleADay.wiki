@@ -1,5 +1,5 @@
 ## [Activity](#activity)
-An **activity** is the core item that the user would like to track.  This is the "apple".  This can be anything such as 
+An **activity** is the core item that the user wants to track.  This is the "apple".  This can be anything such as 
 - Eating an apple
 - Doing an exercise
 - Going for a walk
@@ -8,6 +8,6 @@ An **activity** is the core item that the user would like to track.  This is the
 
 ## [Schedule](#schedule)
 A **schedule** determines the desired tracking of an activity.  Examples:
-- Every day
-- Every Sunday
-- Every Monday, Wednesday, Friday
+- Every day (Going for a walk every day.)
+- Every Sunday (Writing a chapter every Sunday.)
+- Every Monday, Wednesday, Friday (Doing an exercise every M, W, F.)
