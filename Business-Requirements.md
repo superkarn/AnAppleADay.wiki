@@ -1,4 +1,13 @@
 ## [Activities](https://github.com/superkarn/AnAppleADay/wiki/Terminology#activity)
+An Activity has the following properties
+
+| Property       | Required | Values             | Description      |
+|----------------|----------|--------------------|------------------|
+| Name           | ✔️        | Text               |                  |
+| Schedule       | ✔️        | Schedule           |                  |
+| Description    |          | Text               |                  |
+| Private/Public | ✔️        | [Private, Public]  | Default: Private |
+| State          | ✔️        | [Active, Inactive] | Default: Active  |
 
 ### Create Activities
 To create a new Activity, the user must specify a name and a Schedule.  By default all new Activities are set to Private.  The user can change this option to Public.  Optionally the user can add some description to the Activity.
