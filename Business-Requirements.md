@@ -29,3 +29,6 @@ The user can reactivate his/her inactive Activities.  Doing so will put the Acti
 
 
 ## [Schedules](https://github.com/superkarn/AnAppleADay/wiki/Terminology#schedule)
+
+### Setting Schedules
+The user can set a Schedule when creating or editing an Activity.  To start off, the Schedule can comprise of simple options: daily and specific day of of the week, plus time of day.
