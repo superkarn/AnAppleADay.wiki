@@ -27,8 +27,10 @@ A notification is a way for the A3D application to alert the user, such as email
 
 
 ## Schedule
-A **schedule** determines the desired tracking of an activity.  Examples:
-- Every day (Going for a walk every day.)
-- Every Sunday (Writing a chapter every Sunday.)
-- Every Monday, Wednesday, Friday (Doing an exercise every M, W, F.)
+A **schedule** determines the desired tracking of an activity.  It does not exist by itself, but is tied to an Activity.
+
+Some examples are
+- Every day at 05:00 PM (Going for a walk every day.)
+- Every Sunday at 12:00 PM (Writing a chapter every Sunday.)
+- Every Monday, Wednesday, Friday at 10:30 AM (Doing an exercise every M, W, F.)
 
