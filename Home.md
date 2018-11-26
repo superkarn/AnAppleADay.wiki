@@ -1,4 +1,8 @@
 An Apple A Day (A3D) is an application that helps you track things that you want to do regularly.
 
-The concept started off with the saying "an apple a day keeps the doctor away."  This service intends to provide daily tracking of your apples ([activities](https://github.com/superkarn/AnAppleADay/wiki/Terminology#activity)).  Daily is arbitrary and can be set to any [schedule](https://github.com/superkarn/AnAppleADay/wiki/Terminology#schedule), such as every M-W-F, every other day, once a week, etc.
+The concept started off with the saying "an apple a day keeps the doctor away."  This service intends to provide daily tracking of your apples ([activities](https://github.com/superkarn/AnAppleADay/wiki/Terminology#activity)).  Daily is arbitrary and can be set to any [schedule](https://github.com/superkarn/AnAppleADay/wiki/Terminology#schedule).  Same examples are
+
+- Going for a walk every day
+- Writing a chapter every Sunday
+- Doing an exercise every Monday, Wednesday, Friday
 
