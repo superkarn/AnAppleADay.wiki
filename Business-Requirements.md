@@ -7,7 +7,7 @@ An Activity has the following properties (this table might not match the technic
 | Schedule       | ✔️        | Schedule           |                  |
 | Notification   | ✔️        | [Email]            | Default: On      |
 | Description    |          | Text               |                  |
-| Private/Public | ✔️        | [Private, Public]  | Default: Private |
+| Privacy        | ✔️        | [Private, Public]  | Default: Private |
 | State          | ✔️        | [Active, Inactive] | Default: Active  |
 
 ### Create Activities
