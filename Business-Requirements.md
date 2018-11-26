@@ -1,3 +1,6 @@
+## Application Navigation
+![ApplicationMap](https://github.com/superkarn/ratana-assets/blob/master/projects/AnAppleADay/wiki/Business-Requirements/ApplicationMap.png)
+
 ## [Activities](https://github.com/superkarn/AnAppleADay/wiki/Terminology#activity)
 An Activity has the following properties (this table might not match the technical models).
 
