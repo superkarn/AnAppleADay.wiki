@@ -22,6 +22,14 @@ A private Activity is viewable only by the creator.  It is hidden from all the o
 A public Activity is viewable by any user.
 
 
+## Activity Instance
+An Activity Instance is one occurrence of an Activity that is triggered based on the Activity's schedule.  If an Activity is scheduled to trigger every Monday, Wednesday, Friday, then each week, the Activity will have 3 Activity Instances.
+
+An Activity Instance has a timestamp of when it was acknowledged and can be one of 3 types:
+- Fully Completed
+- Partially Completed
+- Not Completed / Skipped
+
 ## Notification
 A notification is a way for the A3D application to alert the user, such as email or SMS.
 
