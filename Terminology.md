@@ -30,6 +30,9 @@ An Activity Instance has a timestamp of when it was acknowledged and can be one 
 - Partially Completed
 - Not Completed / Skipped
 
+An Activity Instance has a Value property.  This property can be used to to measure progress over time (maybe for graphing).
+
+
 ## Notification
 A notification is a way for the A3D application to alert the user, such as email or SMS.
 
