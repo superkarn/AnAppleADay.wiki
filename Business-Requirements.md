@@ -12,6 +12,7 @@ An Activity has the following properties (this table might not match the technic
 | Description    |          | Text               |                  |
 | Privacy        | ✔️        | [Private, Public]  | Default: Private |
 | State          | ✔️        | [Active, Inactive] | Default: Active  |
+| Value Unit     |  ️        | Text               | Used for graphs  |
 
 ### Create An Activity
 To create a new Activity, the user must specify a name and a Schedule.  By default all new Activities are set to Private.  The user can change this option to Public.  Optionally the user can add some description to the Activity.
@@ -23,7 +24,7 @@ The user can deactivate his/her active Activities.  Doing so will put the Activi
 The user can delete his/her Activities.  Doing so will delete all related data, including notifications.  If the user wants to keep the data, he/she should use the Deactivate option instead.
 
 ### Edit An Activity
-The user can choose to edit his/her existing Activities.  The following properties are editable: name, description, private/public, Schedule.
+The user can choose to edit his/her existing Activities.  The following properties are editable: name, description, private/public, Schedule, value unit.
 
 ### Reactivate An Activity
 The user can reactivate his/her inactive Activities.  Doing so will put the Activity back into an [active state](https://github.com/superkarn/AnAppleADay/wiki/Terminology#active-activity).
@@ -42,6 +43,8 @@ The Activity Instance status can be
 - Not Completed / Skipped
 
 If the Instance is not Skipped, it should have a timestamp of when it was marked.
+
+Each Activity Instance can have a value associated.  When set, these values can be used to display a progress graph on the History page.
 
 
 ## [Notifications](https://github.com/superkarn/AnAppleADay/wiki/Terminology#notification)
