@@ -1,4 +1,4 @@
-## Development
+## Frameworks
 | Component           | Technology/Framework                        |
 |---------------------|---------------------------------------------|
 | API                 | ASP.NET Core MVC                            |
@@ -15,3 +15,11 @@
 | Server Side         | ASP.NET Core MVC                            |
 |                     |                                             |
 
+## Projects
+| Project             | Name           |
+|---------------------|----------------|
+| API                 | A3D.Api        |
+| Application Library | A3D.Library    |
+| Main Application    | A3D.Web        |
+| Unit Tests          | A3D.Tests      |
+| Common Library      | Ratana.Library  |
