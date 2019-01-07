@@ -5,6 +5,8 @@ An **activity** is the core item that the user wants to track.  This can be anyt
 - Going for a walk
 - Reading a article
 - Writing a chapter
+- Tracking "what I am thankful for today"
+- Tracking "what did I learn today"
 
 An Activity has 2 states: [Active](#active-activity) and [Inactive](#activity-activity).  
 An Activity can be [Private](#private-activity) or [Public](#public-activity).
