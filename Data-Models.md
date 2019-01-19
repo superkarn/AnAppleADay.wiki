@@ -10,8 +10,8 @@
 | Description       |       |          | nvarchar           |         |
 | ValueUnit         |       |  ️        | nvarchar           |         |
 | Schedule (cron)   |       | ✔️        | nvarchar           |         |
-| Privacy           | FK    | ✔️        | ActivityPrivacy.Id | 1       |
-| State             | FK    | ✔️        | ActivityState.Id   | 1       |
+| PrivacyId         | FK    | ✔️        | ActivityPrivacy.Id | 1       |
+| StateId           | FK    | ✔️        | ActivityState.Id   | 1       |
 | CreatedDate       |       | ✔️        | datetime           | UTC-now |
 | LastModifiedDate  |       |          | datetime           | UTC-now |
 | LastCompletedDate |       |          | datetime           |         |
@@ -22,7 +22,7 @@
 |-------------------|-------|----------|--------------------|---------|
 | Id                | PK    | ✔️        | int                |         |
 | ActivityId        | FK    | ✔️        | Activity.Id        |         |
-| Status            | FK    | ✔️        | ActivityStatus.Id  | 1       |
+| StatusId          | FK    | ✔️        | ActivityStatus.Id  | 1       |
 | CreatedDate       |       | ✔️        | datetime           | UTC-now |
 | LastModifiedDate  |       |          | datetime           | UTC-now |
 | Value             |       |  ️        | nvarchar           |         |
