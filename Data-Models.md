@@ -12,8 +12,8 @@
 | Schedule (cron)   |       | ✔️        | nvarchar           |         |
 | Privacy           | FK    | ✔️        | ActivityPrivacy.Id | 1       |
 | State             | FK    | ✔️        | ActivityState.Id   | 1       |
-| CreatedDate       |       | ✔️        | datetime           |         |
-| LastModifiedDate  |       |          | datetime           |         |
+| CreatedDate       |       | ✔️        | datetime           | UTC-now |
+| LastModifiedDate  |       |          | datetime           | UTC-now |
 | LastCompletedDate |       |          | datetime           |         |
 
 
@@ -23,8 +23,8 @@
 | Id                | PK    | ✔️        | int                |         |
 | ActivityId        | FK    | ✔️        | Activity.Id        |         |
 | Status            | FK    | ✔️        | ActivityStatus.Id  | 1       |
-| CreatedDate       |       | ✔️        | datetime           |         |
-| LastModifiedDate  |       |          | datetime           |         |
+| CreatedDate       |       | ✔️        | datetime           | UTC-now |
+| LastModifiedDate  |       |          | datetime           | UTC-now |
 | Value             |       |  ️        | nvarchar           |         |
 | Notes             |       |          | nvarchar           |         |
                             
@@ -42,9 +42,9 @@
 | Property          | Key   | Required | Values             | Default |
 |-------------------|-------|----------|--------------------|---------|
 | Id                | PK    | ✔️        | int                |         |
-| ActivityId        | FK    | ✔️        | Activity.Id        |         |
 | Username          |       | ✔️        | nvarchar           |         |
 | Email             |       | ✔️        | nvarchar           |         |
+| CreatedDate       |       | ✔️        | datetime           | UTC-now |
                             
                             
 ----                        
