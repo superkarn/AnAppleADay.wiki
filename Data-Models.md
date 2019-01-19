@@ -5,15 +5,15 @@
 | Property          | Key   | Required | Values             | Default |
 |-------------------|-------|----------|--------------------|---------|
 | Id                | PK    | ✔️        | int                |         |
-| OwnerId           | FK    | ✔️        | User.Id            |         |
+| CreatorId         | FK    | ✔️        | ApplicationUser.Id |         |
+| IsActive          |       | ✔️        | bool               | true    |
+| PrivacyId         | FK    | ✔️        | ActivityPrivacy.Id | 1       |
 | Name              |       | ✔️        | nvarchar           |         |
 | Description       |       |          | nvarchar           |         |
 | ValueUnit         |       |  ️        | nvarchar           |         |
 | Schedule (cron)   |       | ✔️        | nvarchar           |         |
-| PrivacyId         | FK    | ✔️        | ActivityPrivacy.Id | 1       |
-| StateId           | FK    | ✔️        | ActivityState.Id   | 1       |
 | CreatedDate       |       | ✔️        | datetime           | UTC-now |
-| LastModifiedDate  |       |          | datetime           | UTC-now |
+| LastModifiedDate  |       | ✔️        | datetime           | UTC-now |
 | LastCompletedDate |       |          | datetime           |         |
 
 
@@ -22,27 +22,29 @@
 |-------------------|-------|----------|--------------------|---------|
 | Id                | PK    | ✔️        | int                |         |
 | ActivityId        | FK    | ✔️        | Activity.Id        |         |
+| CreatorId         | FK    | ✔️        | ApplicationUser.Id |         |
 | StatusId          | FK    | ✔️        | ActivityStatus.Id  | 1       |
-| CreatedDate       |       | ✔️        | datetime           | UTC-now |
-| LastModifiedDate  |       |          | datetime           | UTC-now |
 | Value             |       |  ️        | nvarchar           |         |
 | Notes             |       |          | nvarchar           |         |
+| CreatedDate       |       | ✔️        | datetime           | UTC-now |
+| LastModifiedDate  |       | ✔️        | datetime           | UTC-now |
                             
                             
 ## ActivityNotification        
 | Property          | Key   | Required | Values             | Default |
 |-------------------|-------|----------|--------------------|---------|
 | ActivityId        | PK/FK | ✔️        | Activity.Id        |         |
-| NotificationTypeId| FK    | ✔️        | NotificationType.Id|         |
-| IsEnabled         |       | ✔️        | boolean            |         |
-| Recepient         |       | ✔️        | nvarchar           |         |
+| NotificationTypeId| PK/FK | ✔️        | NotificationType.Id|         |
+| IsEnabled         |       | ✔️        | boolean            | true    |
+| Recipient         |       | ✔️        | nvarchar           |         |
 
   
-## User             
+## ApplicationUser             
 | Property          | Key   | Required | Values             | Default |
 |-------------------|-------|----------|--------------------|---------|
 | Id                | PK    | ✔️        | int                |         |
 | Username          |       | ✔️        | nvarchar           |         |
+| IsActive          |       | ✔️        | boolean            | true    |
 | Email             |       | ✔️        | nvarchar           |         |
 | CreatedDate       |       | ✔️        | datetime           | UTC-now |
                             
@@ -62,20 +64,6 @@
 |----|--------------|-----------------------------------------------|
 |  1 | Private      | Can be viewed only by owner                   |
 |  2 | Public       | Can be viewed by anybody                      |
-                            
-                            
-## ActivityState            
-| Property          | Key   | Required | Values             | Default |
-|-------------------|-------|----------|--------------------|---------|
-| Id                | PK    | ✔️        | int                |         |
-| Name              |       | ✔️        | nvarchar           |         |
-| Description       |       |          | nvarchar           |         |
-                            
-### Values                  
-| Id | Name         | Description                                   |
-|----|--------------|-----------------------------------------------|
-|  1 | Active       | Notifications will be sent on schedule        |
-|  2 | Inactive     | Notifications will not be sent                |
                             
                             
 ## ActivityStatus           
