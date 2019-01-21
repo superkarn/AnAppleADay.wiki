@@ -4,7 +4,7 @@
 ## Activity
 | Property          | Key   | Required | Unique | Values             | Default |
 |-------------------|-------|----------|--------|--------------------|---------|
-| Id                | PK    | ✔️        |        | int                |         |
+| Id                | PK    | ✔️        | ✔️      | int                |         |
 | CreatorId         | FK    | ✔️        |        | ApplicationUser.Id |         |
 | IsActive          |       | ✔️        |        | bool               | true    |
 | PrivacyId         | FK    | ✔️        |        | ActivityPrivacy.Id | 1       |
@@ -20,7 +20,7 @@
 ## ActivityInstance         
 | Property          | Key   | Required | Unique | Values             | Default |
 |-------------------|-------|----------|--------|--------------------|---------|
-| Id                | PK    | ✔️        |        | int                |         |
+| Id                | PK    | ✔️        | ✔️      | int                |         |
 | ActivityId        | FK    | ✔️        |        | Activity.Id        |         |
 | CreatorId         | FK    | ✔️        |        | ApplicationUser.Id |         |
 | StatusId          | FK    | ✔️        |        | ActivityStatus.Id  | 1       |
@@ -33,7 +33,7 @@
 ## ActivityNotification        
 | Property          | Key   | Required | Unique | Values             | Default |
 |-------------------|-------|----------|--------|--------------------|---------|
-| ActivityId        | PK/FK | ✔️        |        | Activity.Id        |         |
+| ActivityId        | PK/FK | ✔️        | ✔️      | Activity.Id        |         |
 | NotificationTypeId| PK/FK | ✔️        |        | NotificationType.Id|         |
 | IsEnabled         |       | ✔️        |        | boolean            | true    |
 | Recipient         |       | ✔️        |        | nvarchar           |         |
@@ -42,7 +42,7 @@
 ## ApplicationUser             
 | Property          | Key   | Required | Unique | Values             | Default |
 |-------------------|-------|----------|--------|--------------------|---------|
-| Id                | PK    | ✔️        |        | int                |         |
+| Id                | PK    | ✔️        | ✔️      | int                |         |
 | Username          |       | ✔️        | ✔️      | nvarchar           |         |
 | IsActive          |       | ✔️        |        | boolean            | true    |
 | Email             |       | ✔️        | ✔️      | nvarchar           |         |
@@ -55,7 +55,7 @@
 ## ActivityPrivacy          
 | Property          | Key   | Required | Unique | Values             | Default |
 |-------------------|-------|----------|--------|--------------------|---------|
-| Id                | PK    | ✔️        |        | int                |         |
+| Id                | PK    | ✔️        | ✔️      | int                |         |
 | Name              |       | ✔️        | ✔️      | nvarchar           |         |
 | Description       |       |          |        | nvarchar           |         |
                             
@@ -69,7 +69,7 @@
 ## ActivityStatus           
 | Property          | Key   | Required | Unique | Values             | Default |
 |-------------------|-------|----------|--------|--------------------|---------|
-| Id                | PK    | ✔️        |        | int                |         |
+| Id                | PK    | ✔️        | ✔️      | int                |         |
 | Name              |       | ✔️        | ✔️      | nvarchar           |         |
 | Description       |       |          |        | nvarchar           |         |
 
@@ -84,7 +84,7 @@
 ## NotificationType           
 | Property          | Key   | Required | Unique | Values             | Default |
 |-------------------|-------|----------|--------|--------------------|---------|
-| Id                | PK    | ✔️        |        | int                |         |
+| Id                | PK    | ✔️        | ✔️      | int                |         |
 | Name              |       | ✔️        | ✔️      | nvarchar           |         |
 | Description       |       |          |        | nvarchar           |         |
 
