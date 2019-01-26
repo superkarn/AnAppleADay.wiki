@@ -9,7 +9,7 @@
 | Cache               | Redis                                       |
 | Database            | SQL Server Express                          |
 | Fault-Handling      | [Polly](http://www.thepollyproject.org)     |
-| Front End           | React + Redux                               |
+| Front End           | React + Redux + Redux-Saga? + formik?       |
 | Log                 | Serilog                                     |
 | ORM                 | EF Core                                     |
 | Server Side         | ASP.NET Core MVC                            |
