@@ -8,10 +8,10 @@
 | CreatorId         | FK    | ✔️        |        | ApplicationUser.Id |         |
 | IsActive          |       | ✔️        |        | bool               | true    |
 | PrivacyId         | FK    | ✔️        |        | ActivityPrivacy.Id | 1       |
-| Name              |       | ✔️        | ✔️      | nvarchar           |         |
-| Description       |       |          |        | nvarchar           |         |
-| ValueUnit         |       |  ️        |        | nvarchar           |         |
-| Schedule (cron)   |       |          |        | nvarchar           |         |
+| Name              |       | ✔️        | ✔️      | string             |         |
+| Description       |       |          |        | string             |         |
+| ValueUnit         |       |  ️        |        | string             |         |
+| Schedule (cron)   |       |          |        | string             |         |
 | CreatedDate       |       |  ️        |        | datetime           | UTC-now |
 | LastModifiedDate  |       |          |        | datetime           | UTC-now |
 | LastCompletedDate |       |          |        | datetime           |         |
@@ -24,8 +24,8 @@
 | ActivityId        | FK    | ✔️        |        | Activity.Id        |         |
 | CreatorId         | FK    | ✔️        |        | ApplicationUser.Id |         |
 | StatusId          | FK    | ✔️        |        | ActivityStatus.Id  | 1       |
-| Value             |       |  ️        |        | nvarchar           |         |
-| Notes             |       |          |        | nvarchar           |         |
+| Value             |       |  ️        |        | string             |         |
+| Notes             |       |          |        | string             |         |
 | CreatedDate       |       |          |        | datetime           | UTC-now |
 | LastModifiedDate  |       |          |        | datetime           | UTC-now |
                             
@@ -36,59 +36,45 @@
 | ActivityId        | PK/FK | ✔️        | ✔️      | Activity.Id        |         |
 | NotificationTypeId| PK/FK | ✔️        |        | NotificationType.Id|         |
 | IsEnabled         |       | ✔️        |        | boolean            | true    |
-| Recipient         |       | ✔️        |        | nvarchar           |         |
+| Recipient         |       | ✔️        |        | string             |         |
 
   
 ## ApplicationUser             
 | Property          | Key   | Required | Unique | Values             | Default |
 |-------------------|-------|----------|--------|--------------------|---------|
 | Id                | PK    | ✔️        | ✔️      | int                |         |
-| Username          |       | ✔️        | ✔️      | nvarchar           |         |
+| Username          |       | ✔️        | ✔️      | string             |         |
 | IsActive          |       | ✔️        |        | boolean            | true    |
-| Email             |       | ✔️        | ✔️      | nvarchar           |         |
+| Email             |       | ✔️        | ✔️      | string             |         |
 | CreatedDate       |       |          |        | datetime           | UTC-now |
 
 
 ----                                            
-# Look Up Tables            
-                            
-## ActivityPrivacy          
+# Look Up Tables
+Note that Look Up tables' primary keys `Id` are not identity (auto-increment).  In order to add new look up values, the new `Id` must be manually specified.  They also all have the following schema:
+
 | Property          | Key   | Required | Unique | Values             | Default |
 |-------------------|-------|----------|--------|--------------------|---------|
 | Id                | PK    | ✔️        | ✔️      | int                |         |
-| Name              |       | ✔️        | ✔️      | nvarchar           |         |
-| Description       |       |          |        | nvarchar           |         |
-                            
-### Values                  
+| Name              |       | ✔️        | ✔️      | string             |         |
+| Description       |       |          |        | string             |         |
+
+## ActivityPrivacy           
 | Id | Name         | Description                                              |
 |----|--------------|----------------------------------------------------------|
 |  1 | Private      | Can be viewed only by owner                              |
 |  2 | Public       | Can be viewed by anybody                                 |
-                                                                               
-                            
-## ActivityStatus           
-| Property          | Key   | Required | Unique | Values             | Default |
-|-------------------|-------|----------|--------|--------------------|---------|
-| Id                | PK    | ✔️        | ✔️      | int                |         |
-| Name              |       | ✔️        | ✔️      | nvarchar           |         |
-| Description       |       |          |        | nvarchar           |         |
 
-### Values          
+
+## ActivityStatus
 | Id | Name         | Description                                              |
 |----|--------------|----------------------------------------------------------|
 |  1 | Skipped      | Activity Instance was skipped (not completed)            |
 |  2 | Partial      | Activity Instance was partially completed                |
 |  3 | Completed    | Activity Instance was completed                          |
-                            
-                            
-## NotificationType           
-| Property          | Key   | Required | Unique | Values             | Default |
-|-------------------|-------|----------|--------|--------------------|---------|
-| Id                | PK    | ✔️        | ✔️      | int                |         |
-| Name              |       | ✔️        | ✔️      | nvarchar           |         |
-| Description       |       |          |        | nvarchar           |         |
 
-### Values          
+ 
+## NotificationType  
 | Id | Name         | Description                                              |
 |----|--------------|----------------------------------------------------------|
 |  1 | Email        | Send notification to an email address                    |
