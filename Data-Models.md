@@ -5,14 +5,14 @@
 | Property          | Key   | Required | Unique | Values             | Default |
 |-------------------|-------|----------|--------|--------------------|---------|
 | Id                | PK    | ✔️        | ✔️      | int                |         |
-| CreatorId         | FK    | ✔️        |        | ApplicationUser.Id |         |
+| CreatorId         | FK    | ✔️        | ✔️ (A)  | ApplicationUser.Id |         |
+| Name              |       | ✔️        | ✔️ (A)  | string             |         |
 | IsActive          |       | ✔️        |        | bool               | true    |
 | PrivacyId         | FK    | ✔️        |        | ActivityPrivacy.Id | 1       |
-| Name              |       | ✔️        | ✔️      | string             |         |
 | Description       |       |          |        | string             |         |
-| ValueUnit         |       |  ️        |        | string             |         |
+| ValueUnit         |       |          |        | string             |         |
 | Schedule (cron)   |       |          |        | string             |         |
-| CreatedDate       |       |  ️        |        | datetime           | UTC-now |
+| CreatedDate       |       |          |        | datetime           | UTC-now |
 | LastModifiedDate  |       |          |        | datetime           | UTC-now |
 | LastCompletedDate |       |          |        | datetime           |         |
 
@@ -24,7 +24,7 @@
 | ActivityId        | FK    | ✔️        |        | Activity.Id        |         |
 | CreatorId         | FK    | ✔️        |        | ApplicationUser.Id |         |
 | StatusId          | FK    | ✔️        |        | ActivityStatus.Id  | 1       |
-| Value             |       |  ️        |        | string             |         |
+| Value             |       |          |        | string             |         |
 | Notes             |       |          |        | string             |         |
 | CreatedDate       |       |          |        | datetime           | UTC-now |
 | LastModifiedDate  |       |          |        | datetime           | UTC-now |
