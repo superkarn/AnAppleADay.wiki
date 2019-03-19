@@ -1,13 +1,19 @@
 ## Set environment to Development
-Run the following command to set environment variable ASPNETCORE_ENVIRONMENT to "Development".  This is needed because running Entity Framework via Package Manager Console doesn't see the setting from project settings.
-
+Run the following command to set environment variable ASPNETCORE_ENVIRONMENT to "Development".  
 ```Powershell
 PM> $Env:ASPNETCORE_ENVIRONMENT = "Development"
 ```
 
 ## Set up databases
-Run the following command from project `A3D.Api` and `A3D.Web` to use Entity Framework code behind to generate the databases.
-
+### A3D.Authentication
 ```Powershell
-PM> Update-Database
+PS> cd <path-to-A3D.Authentication>
+PS> dotnet ef database update
+```
+
+### A3D.Application
+```Powershell
+PS> cd <path-to-A3D.Library>
+PS> dotnet ef migrations add InitialCreate --startup-project ../A3D.Api
+PS> dotnet ef database update --startup-project ../A3D.Api
 ```
