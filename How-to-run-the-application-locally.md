@@ -5,15 +5,9 @@ PM> $Env:ASPNETCORE_ENVIRONMENT = "Development"
 ```
 
 ## Set up databases
-### A3D.Authentication
+### A3D
 ```Powershell
-PS> cd <path-to-A3D.Authentication>
-PS> dotnet ef database update
-```
-
-### A3D.Application
-```Powershell
-PS> cd <path-to-A3D.Library>
-PS> dotnet ef migrations add InitialCreate --startup-project "../A3D.Api" --output-dir "Data/Migrations"
-PS> dotnet ef database update --startup-project ../A3D.Api
+PS> cd <path-to-A3D.Library.Data>
+PS> dotnet ef migrations add InitialCreate --startup-project "../A3D.Web" --output-dir "Data/Migrations"
+PS> dotnet ef database update --startup-project "../A3D.Web"
 ```
