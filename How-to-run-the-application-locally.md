@@ -8,6 +8,6 @@ PM> $Env:ASPNETCORE_ENVIRONMENT = "Development"
 ### A3D
 ```Powershell
 PS> cd <path-to-A3D.Library.Data>
-PS> dotnet ef migrations add InitialCreate --startup-project "../A3D.Web" --output-dir "Data/Migrations"
-PS> dotnet ef database update --startup-project "../A3D.Web"
+PS> dotnet ef migrations add InitialCreate --startup-project "../A3D.Web" --context "ApplicationDbContext" --output-dir "Data/Migrations"
+PS> dotnet ef database update --startup-project "../A3D.Web" --context "ApplicationDbContext"
 ```
