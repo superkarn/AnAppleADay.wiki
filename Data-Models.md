@@ -66,7 +66,7 @@ Note that Look Up tables' primary keys `Id` are not identity (auto-increment).  
 |  2 | Public       | Can be viewed by anybody                                 |
 
 
-## ActivityStatus
+## ActivityInstanceStatus
 | Id | Name         | Description                                              |
 |----|--------------|----------------------------------------------------------|
 |  1 | Skipped      | Activity Instance was skipped (not completed)            |
